@@ -225,9 +225,6 @@ polygon([(x, y + 8) for x, y in toppled], INK)
 polygon(toppled, CUSHION)
 polygon([(232, 806), (380, 776), (410, 856), (262, 890)], CUSHION_D)
 polygon([(252, 812), (368, 788), (392, 846), (276, 874)], CUSHION)
-for cx_, cy_ in toppled:                    # puffy rounded corners
-    disc(cx_, cy_, 17, INK)
-    disc(cx_, cy_, 12, CUSHION)
 disc(322, 832, 13, INK)                     # button
 disc(322, 832, 8, CUSHION_D)
 fur_tuft(300, 806, 18); fur_tuft(372, 850, 15)
